@@ -44,6 +44,7 @@
 | wyh | [`led_shell`](Training/wyh/led_shell/) | PS+PL LED 控制、手写命令解析与仿真验证工程 |
 | chentc857 | [PG002-Day1](Training/chentc857/PG002-Day1/) | Zynq PS Hello World 串口输出作业 |
 | OpenColinkLab | [`msp432-whack-a-mole-fsm`](Training/msp432-whack-a-mole-fsm/) | MSP432 打地鼠 C 状态机、可视化实验台与教学文档 |
+| yyy080410 | [`06_Shell`](Training/yyy080410/06_Shell/) | STM32 串口 Shell：命令表 + 函数指针 + 参数解析，含 led / stu 命令 |
 
 共享培训资料位于：
 
