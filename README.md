@@ -44,6 +44,11 @@
 | wyh | [`led_shell`](Training/wyh/led_shell/) | PS+PL LED 控制、手写命令解析与仿真验证工程 |
 | chentc857 | [PG002-Day1](Training/chentc857/PG002-Day1/) | Zynq PS Hello World 串口输出作业 |
 | OpenColinkLab | [`msp432-whack-a-mole-fsm`](Training/msp432-whack-a-mole-fsm/) | MSP432 打地鼠 C 状态机、可视化实验台与教学文档 |
+| yyy080410 | [`01_STM32_GPIO`](Training/yyy080410/01_STM32_GPIO/) | STM32F103 GPIO 点灯与闪烁（标准外设库工程） |
+| yyy080410 | [`02_ZYNQ_ILA_VIO`](Training/yyy080410/02_ZYNQ_ILA_VIO/) | Zynq PS Hello World + ILA/VIO 在线调试 |
+| yyy080410 | [`03_PWM_Dimmer`](Training/yyy080410/03_PWM_Dimmer/) | TIM3 PWM 呼吸灯，占空比控制 |
+| yyy080410 | [`04_UART_HelloWorld`](Training/yyy080410/04_UART_HelloWorld/) | USART2 串口收发与回显 |
+| yyy080410 | [`05_UART_StudentManager`](Training/yyy080410/05_UART_StudentManager/) | 串口学生管理 CRUD 协议与 ERR 错误码 |
 
 共享培训资料位于：
 
