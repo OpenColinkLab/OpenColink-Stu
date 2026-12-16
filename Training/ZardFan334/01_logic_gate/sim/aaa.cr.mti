@@ -1,0 +1,13 @@
+C:/Users/fkl18/Desktop/verilog/01_logic_gate/src/logic_gate.v {1 {vlog -work work -vopt -stats=none C:/Users/fkl18/Desktop/verilog/01_logic_gate/src/logic_gate.v
+Model Technology ModelSim SE-64 vlog 2019.2 Compiler 2019.04 Apr 17 2019
+-- Compiling module logic_gate
+
+Top level modules:
+	logic_gate
+
+} {} {}} C:/Users/fkl18/Desktop/verilog/01_logic_gate/sim/tb_logic_gate.v {0 {vlog -work work -vopt -stats=none C:/Users/fkl18/Desktop/verilog/01_logic_gate/sim/tb_logic_gate.v
+Model Technology ModelSim SE-64 vlog 2019.2 Compiler 2019.04 Apr 17 2019
+-- Compiling module tb_logic_gate
+** Error: (vlog-13069) C:/Users/fkl18/Desktop/verilog/01_logic_gate/sim/tb_logic_gate.v(48): near ")": syntax error, unexpected ')', expecting .* or '.'.
+
+} {4.0 5.0} {}}
